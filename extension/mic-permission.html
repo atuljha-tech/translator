@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Translator — Microphone Permission</title>
+    <style>
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        background: #020617;
+        color: #f1f5f9;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      }
+      .card {
+        max-width: 420px;
+        padding: 28px;
+        border-radius: 18px;
+        border: 1px solid #1e293b;
+        background: #0f172a;
+        text-align: center;
+      }
+      h1 { font-size: 18px; margin: 0 0 8px; }
+      p { font-size: 13px; color: #94a3b8; line-height: 1.5; margin: 0 0 18px; }
+      button {
+        background: #4f46e5;
+        color: #fff;
+        border: 0;
+        border-radius: 10px;
+        padding: 10px 18px;
+        font-size: 13px;
+        font-weight: 600;
+        cursor: pointer;
+      }
+      button:hover { background: #6366f1; }
+      .status { margin-top: 14px; font-size: 13px; color: #34d399; }
+      .error { color: #fb7185; }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <h1>Grant Microphone Access for Translator</h1>
+      <p>
+        Chrome requires microphone permission once on the extension origin if you want
+        your own voice translated alongside remote Google Meet speakers.
+      </p>
+      <button id="grantBtn" type="button">Allow Microphone</button>
+      <div id="status" class="status"></div>
+    </div>
+    <script src="mic-permission.js"></script>
+  </body>
+</html>
